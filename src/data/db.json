@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "email": "test1@gmail.com",
+      "password": "$2a$10$jLvPEaEOCiaQi1eyCJBMLOepZU1usSvWzRn9q9TimnLqeVIi/sFCO",
+      "fullName": "Nguyễn Văn Test",
+      "phone": "0909123456",
+      "sex": "Nam",
+      "dateOfBirth": "2000-01-01",
+      "city": "HCM",
+      "district": "Quận 1",
+      "address": "123 Lê Lợi",
+      "IDCardNumber": "123456789",
+      "id": 1
+    },
+    {
+      "email": "khoa98921@donga.edu.vn",
+      "password": "$2a$10$t3UslzhB1jk.AHcIHy35lO/zFaX0qsZFph5I4JoZIYTHcXsDQaoM.",
+      "fullName": "Dang Khoa Nguyen",
+      "dateOfBirth": "16-01-2026",
+      "phone": "0788515490",
+      "city": "danang",
+      "district": "camle",
+      "address": "61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng\n61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng",
+      "sex": "Nam",
+      "IDCardNumber": "01468678765",
+      "id": 2
+    },
+    {
+      "email": "dangkhoa241024@gmail.com",
+      "password": "$2a$10$OT7t3zVxJU2dS1aeK9SS..VX3DPY6QOhZgqkYSPAgXhX5MPfb.Pa2",
+      "fullName": "Dang Khoa Nguyen",
+      "dateOfBirth": "28-01-2026",
+      "phone": "0788515490",
+      "city": "danang",
+      "district": "haichau",
+      "address": "61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng\n61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng",
+      "sex": "Nam",
+      "IDCardNumber": "0987654333",
+      "id": 3
+    },
+    {
+      "email": "test123@donga.edu.vn",
+      "password": "$2a$10$z3hVyoz6XDjcZHHeIS9HPuoLb9yrOGd2wBvAquB04ZAB6y4aKLNcG",
+      "fullName": "test123",
+      "dateOfBirth": "01-01-2026",
+      "phone": "0788515490",
+      "city": "danang",
+      "district": "thanhkhe",
+      "address": "61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng\n61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng",
+      "sex": "Nam",
+      "IDCardNumber": "389173274273",
+      "id": 4
+    },
+    {
+      "email": "khoa123@donga.edu.vn",
+      "password": "$2a$10$IDNzz53OSTaKx/7hfUCcoOU6tFRohT4jqRQAH7GTHohv6CiVtoHZW",
+      "fullName": "Dang Khoa Nguyen123",
+      "dateOfBirth": "01-01-2026",
+      "phone": "0788515490",
+      "city": "danang",
+      "district": "camle",
+      "address": "61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng\n61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng",
+      "sex": "Nam",
+      "IDCardNumber": "123123123",
+      "id": 5
+    },
+    {
+      "email": "khoa333@donga.edu.vn",
+      "password": "$2a$10$qjuiL5In3SgZodDwksm1j.EPUwxSysS7Yo9Qylq50Fd.E2tJ/OHhK",
+      "fullName": "Dang Khoa Nguyen",
+      "dateOfBirth": "09-01-2026",
+      "phone": "0788515490",
+      "city": "danang",
+      "district": "",
+      "address": "61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng\n61 Hồ Huân Nghiệp, Bắc Mỹ An, Đà Nẵng",
+      "sex": "Nam",
+      "IDCardNumber": "012345654345",
+      "id": 6
+    }
+  ]
+}
